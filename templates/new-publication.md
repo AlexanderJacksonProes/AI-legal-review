@@ -7,6 +7,8 @@ description: "One or two sentences describing the article. This appears on the h
 # Optional — delete any line you don't need:
 # question: "The original essay question, if the piece answers one."
 # ogImage: "/assets/images/og-your-article-slug.png"
+# label: "Example of first-class work"   # optional badge
+# labelNote: "One line explaining the badge, shown on the article page."
 # draft: true          # hides the article from the site until you remove this line
 ---
 

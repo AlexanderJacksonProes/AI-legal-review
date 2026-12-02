@@ -1,6 +1,6 @@
 {#- Reusable publication listing. Expects `pub` (a collection item) and optional `featured`. -#}
 <article class="pub-card{% if featured %} pub-card--featured{% endif %}">
-  <p class="kicker">{{ pub.data.category }}</p>
+  <p class="kicker">{{ pub.data.category }}{% if pub.data.label %}<span class="badge">{{ pub.data.label }}</span>{% endif %}</p>
   <h3 class="pub-title"><a class="pub-link" href="{{ pub.url }}">{{ pub.data.title }}</a></h3>
   {%- if featured and pub.data.question %}
   <p class="pub-question">“{{ pub.data.question }}”</p>

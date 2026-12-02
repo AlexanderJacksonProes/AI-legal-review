@@ -55,7 +55,7 @@ export default function (eleventyConfig) {
   eleventyConfig.addFilter("isoDate", (d) => new Date(d).toISOString().slice(0, 10));
   eleventyConfig.addFilter("readingTime", (html) => {
     const text = String(html || "")
-      .replace(/<section class="footnotes"[\s\S]*<\/section>/, "")
+      .replace(/<section class="(footnotes|references)"[\s\S]*<\/section>/, "")
       .replace(/<[^>]+>/g, " ");
     const words = text.split(/\s+/).filter(Boolean).length;
     return `${Math.max(1, Math.round(words / 225))} min read`;

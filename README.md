@@ -123,6 +123,7 @@ The newest article (by `date`) automatically becomes the featured article on the
 **Optional extras**
 
 - `question: "…"` shows an original essay question under the title.
+- `label: "Example of first-class work"` adds a small badge beside the category on listings and under the title on the article page; `labelNote: "…"` adds an explanatory line under the badge on the article page.
 - `draft: true` keeps an article off the site while you prepare it.
 - `ogImage: "/assets/images/…png"` sets a custom link-preview image (1200 × 630 px). Without it, the site's default preview image is used.
 
